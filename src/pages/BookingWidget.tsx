@@ -77,7 +77,7 @@ export default function BookingWidget({ tenant, services, staff }: Props) {
         staff_id: staffId,
         client_name: name.trim(),
         client_email: email.trim(),
-        client_phone: phone.trim() || null,
+        client_phone: phone.trim(),
         notes: notes.trim() || null,
         start_time: slot.toISOString(),
         status: 'pending',
@@ -278,7 +278,7 @@ export default function BookingWidget({ tenant, services, staff }: Props) {
             </div>
             <div>
               <label htmlFor="c-phone" className="block text-sm font-medium text-slate-700 mb-1.5">رقم الهاتف (اختياري)</label>
-              <input id="c-phone" type="tel" dir="ltr" value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="05xxxxxxxx" className={inputCls} />
+              <input id="c-phone" type="tel" dir="ltr" value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="05xxxxxxxx" required className={inputCls} />
             </div>
             <div>
               <label htmlFor="c-notes" className="block text-sm font-medium text-slate-700 mb-1.5">ملاحظات (اختياري)</label>

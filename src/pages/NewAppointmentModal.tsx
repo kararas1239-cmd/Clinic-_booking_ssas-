@@ -1,3 +1,4 @@
+import { buildAppointmentWhatsAppUrl } from "../lib/whatsapp";
 import { useEffect, useMemo, useState, type FormEvent } from 'react';
 import { Loader2, X } from 'lucide-react';
 import { supabase } from '@/lib/supabase';
